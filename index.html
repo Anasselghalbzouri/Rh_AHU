@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome Back</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="brand-panel" aria-hidden="true">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="brand-content">
+          <p class="kicker">Secure Access</p>
+          <h1>Manage your air systems from one beautiful dashboard.</h1>
+          <p class="subtext">
+            Real-time alerts, diagnostics, and insights for your AHU infrastructure.
+          </p>
+        </div>
+      </section>
+
+      <section class="login-panel" aria-labelledby="login-title">
+        <div class="login-card">
+          <div class="logo">RH</div>
+          <h2 id="login-title">Welcome back</h2>
+          <p class="hint">Sign in to continue.</p>
+
+          <form class="login-form" action="#" method="post">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@company.com" required />
+
+            <label for="password">Password</label>
+            <div class="password-wrap">
+              <input
+                id="password"
+                name="password"
+                type="password"
+                placeholder="Enter your password"
+                minlength="8"
+                required
+              />
+              <button type="button" class="toggle-password" aria-label="Show password">Show</button>
+            </div>
+
+            <div class="form-row">
+              <label class="checkbox-wrap">
+                <input type="checkbox" name="remember" />
+                <span>Remember me</span>
+              </label>
+              <a href="#" class="link">Forgot password?</a>
+            </div>
+
+            <button type="submit" class="btn-primary">Sign in</button>
+          </form>
+
+          <p class="signup">New here? <a href="#" class="link">Create an account</a></p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
